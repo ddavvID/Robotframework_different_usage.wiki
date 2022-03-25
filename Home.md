@@ -1,8 +1,8 @@
-*** Settings ***
-Library           SeleniumLibrary
+`*** Settings ***`
+`Library           SeleniumLibrary`
 
 
-*** Variables ***
-${BROWSER}        chrome
+`*** Variables ***`
+`${BROWSER}        chrome`
 
-*** Test Cases ***
+`*** Test Cases ***`
